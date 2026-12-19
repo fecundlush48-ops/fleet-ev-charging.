@@ -1,0 +1,5 @@
+Bay,Charger Type,Vehicle Tier,Target SoC,Cutoff Time
+Bay 1,DC Fast 150kW,Tier 1,100%,05:00
+Bay 2,DC Fast 150kW,Tier 1,100%,05:00
+Bay 3,AC Level 2,Tier 2,85%,06:00
+Bay 4,AC Level 2,Tier 3,80%,07:00
